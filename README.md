@@ -1,14 +1,14 @@
 ## 👋 Hi, I am KG-X!
 
-## Languages
+## 💻 Languages
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KG-X)
 
-## Hobbies
+## 💡 Hobbies
 - 🎵 Music
 - 🎤 哦哦啊啊诶诶
 - 🎹 Piano
 
-## Random Thought
+## 💭 Random Thought
 > 🤖 The development of AI is truly beyond my imagination.  
 > 🌱 I hope it will make humanity happier, and I also hope I can embrace change instead of fearing it.  
 > ✨ Best of luck!
