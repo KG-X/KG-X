@@ -1,7 +1,7 @@
-## 👋 Hi, I am KG-X!
+## 👋 Hi, I'm KG-X. Welcome!
 
 ## 💻 Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KG-X)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KG-X&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 
 ## 💡 Hobbies
 - 🎵 Music
