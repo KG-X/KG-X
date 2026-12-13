@@ -1,16 +1,18 @@
-## Hi there 👋
+## 👋 Hi, I am KG-X!
 
-<!--
-**KG-X/KG-X** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Languages
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KG-X)
 
-Here are some ideas to get you started:
+## Hobbies
+- 🎵 Music
+- 🎤 哦哦啊啊诶诶
+- 🎹 Piano
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Random Thought
+> 🤖 The development of AI is truly beyond my imagination.  
+> 🌱 I hope it will make humanity happier, and I also hope I can embrace change instead of fearing it.  
+> ✨ Best of luck!
+>
+> 🤖 AI 的发展实在是超乎了我的想象。  
+> 🌱 希望它能让人类变得更幸福，也希望我能拥抱变化，不再害怕。  
+> ✨ 祝好运！
